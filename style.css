@@ -1,0 +1,127 @@
+/* style.css */
+body {
+    margin: 0;
+    background-color: #000;
+    color: #fff;
+    font-family: Helvetica, sans-serif;
+    overflow: hidden;
+}
+
+a {
+    color: #8ff;
+}
+
+/* LOGIN SCREEN STYLES (Requirement: Image A) */
+#login-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #ffffff;
+    z-index: 9999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-card {
+    background: white;
+    padding: 40px;
+    border-radius: 8px;
+    text-align: center;
+    color: #333;
+    width: 400px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+
+/* 3D TABLE MENU */
+#menu {
+    position: absolute;
+    bottom: 20px;
+    width: 100%;
+    text-align: center;
+}
+
+/* THE TILES (Requirement: Image B) */
+.element {
+    width: 120px;
+    height: 160px;
+    box-shadow: 0px 0px 12px rgba(0,255,255,0.5);
+    border: 1px solid rgba(127,255,255,0.25);
+    text-align: center;
+    /* line-height: normal; */
+    cursor: default;
+    position: relative; /* just add */
+}
+
+.element:hover {
+    box-shadow: 0px 0px 12px rgba(0,255,255,0.75);
+    border: 1px solid rgba(127,255,255,0.75);
+}
+
+/* Country - Top Left */
+.element .country-label {
+    position: absolute;
+    top: 8px;
+    left: 10px;
+    font-size: 11px;
+    letter-spacing: 0.5px;
+    color: rgba(255, 255, 255, 0.95);
+    /* font-family: Helvetica, sans-serif; */
+}
+
+/* Age/Index positioning */
+.element .number {
+    position: absolute;
+    top: 8px;
+    right: 10px;
+    font-size: 11px;
+    color: rgba(255, 255, 255, 0.9);
+    /* font-family: Helvetica, sans-serif; */
+}
+
+.element img {
+    display: block;
+    margin: 34px auto 10px auto; /* pushes below labels */
+    width: 68px;
+    height: 68px;
+    border-radius: 6px;
+    border: 1px solid rgba(255,255,255,0.4);
+    object-fit: cover;
+}
+
+/* Name/Symbol positioning */
+.element .name-label {
+    font-size: 11px;
+    font-weight: bold;
+    color: #fff;
+    margin-bottom: 2px;
+}
+
+/* Details positioning (Country, Interest, Worth) */
+.element .interest-label {
+    font-size: 9px;
+    color: rgba(180,255,255,0.75);
+    margin-top: 1px;
+}
+
+/* BUTTON STYLES */
+button {
+    color: rgba(127,255,255,0.75);
+    background: transparent;
+    outline: 1px solid rgba(127,255,255,0.75);
+    border: 0px;
+    padding: 5px 10px;
+    cursor: pointer;
+    margin: 0 5px;
+}
+
+button:hover {
+    background-color: rgba(0,255,255,0.5);
+}
+
+button:active {
+    color: #000000;
+    background-color: rgba(0,255,255,0.75);
+}
